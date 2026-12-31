@@ -1,6 +1,12 @@
 # Online Store · Cart pricing
 
-The first runnable part of this store is a [cart calculator](online-store-1/src/cart.mjs). It combines repeated SKUs, checks available stock and calculates subtotals in integer paise using catalog prices. A quote leaves inventory unchanged.
+The [basket demo](online-store-1/index.html) uses a [cart calculator](online-store-1/src/cart.mjs). It combines repeated SKUs, checks available stock and calculates subtotals in integer paise using catalog prices. A quote leaves inventory unchanged.
+
+## Try the basket
+
+From the repository root run `python -m http.server 8000 --bind 127.0.0.1 --directory online-store-1` and open [localhost:8000](http://localhost:8000/). Add two gel pens and a notebook for ₹91.48. Adding the third pen disables its plus button. Refreshing clears the basket.
+
+## Tests
 
 Run `node --test online-store-1/cart.test.mjs` from the root with Node.js 24. No database or package installation is needed.
 
